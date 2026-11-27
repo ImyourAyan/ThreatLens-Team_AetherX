@@ -10,7 +10,7 @@ The primary objective is to help cybersecurity professionals identify, understan
 
 ## 2. Data Flow Diagram
 
-```text
+```
 Security Log Input
         |
         v
